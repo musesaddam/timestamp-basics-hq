@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is a Discord Timestamp? A Beginner's Plain-English Guide</title>
+<meta name="description" content="A plain-English guide to Discord timestamps for beginners: what the code means, when to use it, and copy and paste examples to try.">
+<link rel="canonical" href="https://musesaddam.github.io/timestamp-basics-hq/what-is-a-discord-timestamp.html">
+<meta property="og:title" content="What Is a Discord Timestamp? A Beginner's Plain-English Guide">
+<meta property="og:description" content="A plain-English guide to Discord timestamps for beginners: what the code means, when to use it, and copy and paste examples to try.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://musesaddam.github.io/timestamp-basics-hq/what-is-a-discord-timestamp.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Is a Discord Timestamp? A Beginner's Plain-English Guide",
+  "description": "A plain-English guide to Discord timestamps for beginners: what the code means, when to use it, and copy and paste examples to try.",
+  "author": {
+    "@type": "Organization",
+    "name": "Timestamp Basics HQ"
+  },
+  "datePublished": "2026-12-14",
+  "mainEntityOfPage": "https://musesaddam.github.io/timestamp-basics-hq/what-is-a-discord-timestamp.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do Discord timestamps change for each reader?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Discord shows the same moment in each reader's own timezone, so nobody has to convert the time by hand."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a bot to use a timestamp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You just paste the code into a normal message and Discord formats it for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the letter at the end mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The letter picks the style, such as a short time, a full date, or a relative phrase like in 2 hours."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-nav"><div class="nav-inner"><a class="logo" href="index.html">Timestamp <span>Basics HQ</span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="what-is-a-discord-timestamp.html">What Is It?</a><a href="how-discord-timestamps-work.html">How It Works</a><a href="your-first-discord-timestamp.html">First Timestamp</a><a href="discord-timestamp-mistakes.html">Mistakes</a><a href="discord-timestamp-cheat-sheet.html">Cheat Sheet</a><a href="about.html">About</a></nav></div></header>
+<main class="wrap">
+<div class="article-layout"><article class="article"><h1>What Is a Discord Timestamp? A Beginner's Plain-English Guide</h1><p class="lede">One short code, and every reader sees the right time in their own timezone. Here is what that code is and why it helps.</p>
+<p>If you run a Discord server, join events, or just chat with friends in other countries, you have probably hit the timezone problem. Someone says "game night at 8pm" and everyone nods, then half the group arrives an hour early. Nobody did anything wrong. The time was just written in a way that meant different things to different people.</p>
+<p>A Discord timestamp solves that with one short code. You paste the code into your message, and Discord shows each reader the date and time in their own timezone. Same moment, local time for everyone. It feels a bit like magic the first time you see it, but the idea underneath is simple.</p>
+<h2>What the code looks like</h2>
+<p>Every Discord timestamp follows the same pattern: <code>&lt;t:UNIX:STYLE&gt;</code>. The word UNIX stands for a long number, and STYLE is a single letter. Here is a real one you can copy and paste into Discord to try it: <code>&lt;t:1735689600:F&gt;</code>. That number points to 1 January 2025 at 00:00 UTC, and the letter <code>F</code> asks Discord to show the full date and time.</p>
+<p>When you send that message, your friends will not see the code. They will see a clean, readable date, adjusted for where they live. A friend in London and a friend in New York will see different clock times, but both will be looking at the exact same moment. That is the whole point.</p>
+<p>You can also ask for a relative time, which counts down or counts up for you. Try <code>&lt;t:1767225600:R&gt;</code>. The <code>R</code> style shows wording like "in 2 hours" or "3 days ago", and it updates as time passes. It is perfect for deadlines, stream starts, and event reminders.</p>
+<h2>Why the long number?</h2>
+<p>That long number is called Unix time. It counts the seconds since 1 January 1970 at 00:00 UTC. Computers love this system because one number can describe one exact moment, with no timezone confusion baked in. If you want the background, the <a href="https://en.wikipedia.org/wiki/Unix_time">Wikipedia guide to Unix time</a> explains the history in a friendly way.</p>
+<p>You do not need to memorise any of this. In practice, you will pick a date and time in a tool, copy the code it gives you, and paste it into Discord. Knowing what the number means just helps you trust it, and it makes troubleshooting much easier later. Our guide on <a href="how-discord-timestamps-work.html">how Discord timestamps work behind the scenes</a> goes a little deeper if you are curious.</p>
+<h2>When should you use one?</h2>
+<p>Use a timestamp any time the exact moment matters and your readers are not all in one place. Event announcements are the classic case: raids, watch parties, classes, meetings, and giveaways all run more smoothly when nobody has to convert times.</p>
+<p>They are also great for deadlines. A relative timestamp tells people how long they have left without you editing the message every hour. And for simple scheduling with friends, a short time style keeps the message tidy while still being clear.</p>
+<p>If you are ready to try it, follow <a href="your-first-discord-timestamp.html">your first Discord timestamp in under a minute</a> for a gentle walkthrough. You can also keep the <a href="discord-timestamp-cheat-sheet.html">Discord timestamp cheat sheet</a> open while you practise, since it lists every style on one page.</p>
+<h2>A quick word of reassurance</h2>
+<p>Beginners often worry they will break something. You will not. The worst that can happen is Discord shows your code as plain text, which just means a small typo crept in. You can edit the message and fix it. Nothing is permanent, and nobody's server will fall over.</p>
+<p>That is really all there is to it. One code, one exact moment, and a time that makes sense to every reader. Head back to the <a href="index.html">Timestamp Basics HQ homepage</a> any time you want the full set of beginner guides in one place.</p>
+<div class="faq"><h2>Frequently asked questions</h2>
+<h3>Do Discord timestamps change for each reader?</h3><p>Yes. Discord shows the same moment in each reader's own timezone, so nobody has to convert the time by hand.</p>
+<h3>Do I need a bot to use a timestamp?</h3><p>No. You just paste the code into a normal message and Discord formats it for you.</p>
+<h3>What does the letter at the end mean?</h3><p>The letter picks the style, such as a short time, a full date, or a relative phrase like in 2 hours.</p></div>
+</article><aside class="quick-ref"><h2>Quick reference</h2><ul><li>Format: <code>&lt;t:UNIX:STYLE&gt;</code></li><li><code>t</code> short time, <code>T</code> long time</li><li><code>d</code> short date, <code>D</code> long date</li><li><code>f</code> short date and time</li><li><code>F</code> long date and time</li><li><code>R</code> relative, like in 2 hours</li><li>Example: <code>&lt;t:1735689600:F&gt;</code></li></ul></aside></div>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>Timestamp Basics HQ. A plain-English guide for Discord beginners.</span><span><a href="about.html">About</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a></span></div></footer>
+</body>
+</html>

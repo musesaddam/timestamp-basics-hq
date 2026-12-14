@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 Beginner Mistakes That Break Discord Timestamps</title>
+<meta name="description" content="The 7 beginner mistakes that break Discord timestamps, from stray spaces to milliseconds, with quick fixes for each one.">
+<link rel="canonical" href="https://musesaddam.github.io/timestamp-basics-hq/discord-timestamp-mistakes.html">
+<meta property="og:title" content="7 Beginner Mistakes That Break Discord Timestamps">
+<meta property="og:description" content="The 7 beginner mistakes that break Discord timestamps, from stray spaces to milliseconds, with quick fixes for each one.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://musesaddam.github.io/timestamp-basics-hq/discord-timestamp-mistakes.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "7 Beginner Mistakes That Break Discord Timestamps",
+  "description": "The 7 beginner mistakes that break Discord timestamps, from stray spaces to milliseconds, with quick fixes for each one.",
+  "author": {
+    "@type": "Organization",
+    "name": "Timestamp Basics HQ"
+  },
+  "datePublished": "2026-12-14",
+  "mainEntityOfPage": "https://musesaddam.github.io/timestamp-basics-hq/discord-timestamp-mistakes.html"
+}
+</script>
+</head>
+<body>
+<header class="site-nav"><div class="nav-inner"><a class="logo" href="index.html">Timestamp <span>Basics HQ</span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="what-is-a-discord-timestamp.html">What Is It?</a><a href="how-discord-timestamps-work.html">How It Works</a><a href="your-first-discord-timestamp.html">First Timestamp</a><a href="discord-timestamp-mistakes.html">Mistakes</a><a href="discord-timestamp-cheat-sheet.html">Cheat Sheet</a><a href="about.html">About</a></nav></div></header>
+<main class="wrap">
+<div class="article-layout"><article class="article"><h1>7 Beginner Mistakes That Break Discord Timestamps</h1><p class="lede">If your code shows as plain text, it is almost certainly one of these seven small things. Each fix takes seconds.</p>
+<p>Your timestamp showed up as ugly plain text instead of a nice date. It happens to everyone, usually in the first week. The good news is that Discord is strict in a helpful way: if the code shows as text, one small thing is off, and it is almost always one of the seven mistakes below.</p>
+<p>Work through them in order, edit your message, and watch it snap into place. Each fix takes seconds.</p>
+<h2>1. A missing bracket or colon</h2>
+<p>The pattern must be exact: <code>&lt;t:UNIX:STYLE&gt;</code>. Forget the closing bracket, or drop a colon, and Discord treats it as ordinary text. Compare your code with a working example like <code>&lt;t:1735689600:F&gt;</code> and check each character.</p>
+<h2>2. Spaces inside the code</h2>
+<p>A space after the colon or before the bracket breaks the pattern. Writing <code>&lt;t: 1735689600:F&gt;</code> looks harmless, but Discord will not recognise it. Keep the whole code as one unbroken string with no spaces anywhere inside.</p>
+<h2>3. Using milliseconds instead of seconds</h2>
+<p>Unix time for Discord is in seconds. Some tools hand you milliseconds, which adds three extra digits and sends your date thousands of years into the future. If your timestamp shows a wild year, check the length of the number. Current dates use ten digits, like the number in <code>&lt;t:1767225600:R&gt;</code>.</p>
+<h2>4. The wrong style letter</h2>
+<p>Only seven letters work: <code>t</code>, <code>T</code>, <code>d</code>, <code>D</code>, <code>f</code>, <code>F</code>, and <code>R</code>. Case matters, too. Lowercase <code>f</code> and uppercase <code>F</code> are both valid but look different, while a letter like <code>X</code> will not format at all. When in doubt, check the <a href="discord-timestamp-cheat-sheet.html">cheat sheet of every timestamp format</a> before you send.</p>
+<h2>5. Picking the time in the wrong timezone</h2>
+<p>This one is sneaky because the code formats perfectly, just for the wrong moment. It usually happens when a generator is set to UTC but you entered your local time, or the other way around. Always confirm which timezone the tool is using, and sanity check the result against your own clock after sending.</p>
+<p>A relative timestamp is a great cross-check here. If the event is tomorrow but <code>R</code> says "in 3 days", something is off with the number, not the letter.</p>
+<h2>6. Wrapping the code in a code block</h2>
+<p>Discord does not format timestamps inside code blocks or backticks. That is by design, since code blocks show text exactly as written. It is useful when you want to teach the syntax, but frustrating when you wanted a live date. Paste the code as normal message text and it will format.</p>
+<p>The same goes for quoting tricks and some markdown combinations. If your message looks heavily formatted, try sending the timestamp on its own line. Discord's <a href="https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline">markdown formatting help page</a> explains how these features interact.</p>
+<h2>7. Copying a rendered date instead of the code</h2>
+<p>When you copy someone else's formatted timestamp, you usually get the readable date, not the code underneath. Pasting that gives your readers a fixed time in one timezone, which defeats the purpose. Ask the sender for the code, or rebuild it from the date they meant.</p>
+<h2>One more check: read it as a reader</h2>
+<p>After the code formats, read the whole message out loud in your head. A timestamp can be technically correct and still confuse people if the sentence around it is vague. Say what is happening, then give the time, then say what readers should do next.</p>
+<p>For example, "Entries close <code>&lt;t:1767225600:F&gt;</code>, so post your screenshot before then" leaves no doubt. Clear words plus a clear time is the combination that actually gets people to show up.</p>
+<h2>A calm way to debug</h2>
+<p>Send a known good example first, like <code>&lt;t:1735689600:F&gt;</code>, in a private channel. If that formats, your account and channel are fine, and the problem is inside your code. Then swap in your number, then your letter, one change at a time.</p>
+<p>Still stuck? Revisit <a href="your-first-discord-timestamp.html">the step-by-step first timestamp walkthrough</a> and compare each step. Or start again from the <a href="index.html">Timestamp Basics HQ homepage</a>, where every guide is one click away.</p>
+</article><aside class="quick-ref"><h2>Quick reference</h2><ul><li>Format: <code>&lt;t:UNIX:STYLE&gt;</code></li><li><code>t</code> short time, <code>T</code> long time</li><li><code>d</code> short date, <code>D</code> long date</li><li><code>f</code> short date and time</li><li><code>F</code> long date and time</li><li><code>R</code> relative, like in 2 hours</li><li>Example: <code>&lt;t:1735689600:F&gt;</code></li></ul></aside></div>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>Timestamp Basics HQ. A plain-English guide for Discord beginners.</span><span><a href="about.html">About</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a></span></div></footer>
+</body>
+</html>

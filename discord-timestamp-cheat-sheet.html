@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discord Timestamp Cheat Sheet: Every Format on One Page</title>
+<meta name="description" content="Discord timestamp cheat sheet with every format on one page: t, T, d, D, f, F and R styles with copy and paste examples.">
+<link rel="canonical" href="https://musesaddam.github.io/timestamp-basics-hq/discord-timestamp-cheat-sheet.html">
+<meta property="og:title" content="Discord Timestamp Cheat Sheet: Every Format on One Page">
+<meta property="og:description" content="Discord timestamp cheat sheet with every format on one page: t, T, d, D, f, F and R styles with copy and paste examples.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://musesaddam.github.io/timestamp-basics-hq/discord-timestamp-cheat-sheet.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Discord Timestamp Cheat Sheet: Every Format on One Page",
+  "description": "Discord timestamp cheat sheet with every format on one page: t, T, d, D, f, F and R styles with copy and paste examples.",
+  "author": {
+    "@type": "Organization",
+    "name": "Timestamp Basics HQ"
+  },
+  "datePublished": "2026-12-14",
+  "mainEntityOfPage": "https://musesaddam.github.io/timestamp-basics-hq/discord-timestamp-cheat-sheet.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which style should I use for events?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use F for the full date and time, or add R next to it so readers also see a countdown."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I leave the style letter out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A code with no style letter uses the short date and time style by default."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the R style update on its own?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Relative timestamps update as time passes, so in 2 hours becomes in 1 hour without any edits."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-nav"><div class="nav-inner"><a class="logo" href="index.html">Timestamp <span>Basics HQ</span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="what-is-a-discord-timestamp.html">What Is It?</a><a href="how-discord-timestamps-work.html">How It Works</a><a href="your-first-discord-timestamp.html">First Timestamp</a><a href="discord-timestamp-mistakes.html">Mistakes</a><a href="discord-timestamp-cheat-sheet.html">Cheat Sheet</a><a href="about.html">About</a></nav></div></header>
+<main class="wrap">
+<div class="article-layout"><article class="article"><h1>Discord Timestamp Cheat Sheet: Every Format on One Page</h1><p class="lede">Every style, one table, and copy and paste examples. Keep this page handy for event night.</p>
+<p>Bookmark this page. It holds every Discord timestamp format in one place, with examples you can copy, so you never have to guess which letter does what in the middle of posting an event.</p>
+<p>Quick refresher first. Every code follows <code>&lt;t:UNIX:STYLE&gt;</code>, where UNIX is the seconds since 1 January 1970 in UTC and STYLE is one letter. Change the letter and you change the look, never the moment. If that sentence is new to you, start with <a href="what-is-a-discord-timestamp.html">what a Discord timestamp is</a>, then come back here.</p>
+<h2>Every format at a glance</h2>
+<table><thead><tr><th>Style</th><th>What it shows</th><th>Example code</th></tr></thead><tbody>
+<tr><td><code>t</code></td><td>Short time</td><td><code>&lt;t:1735689600:t&gt;</code></td></tr>
+<tr><td><code>T</code></td><td>Long time, with seconds</td><td><code>&lt;t:1735689600:T&gt;</code></td></tr>
+<tr><td><code>d</code></td><td>Short date</td><td><code>&lt;t:1735689600:d&gt;</code></td></tr>
+<tr><td><code>D</code></td><td>Long date</td><td><code>&lt;t:1735689600:D&gt;</code></td></tr>
+<tr><td><code>f</code></td><td>Short date and time</td><td><code>&lt;t:1735689600:f&gt;</code></td></tr>
+<tr><td><code>F</code></td><td>Long date and time</td><td><code>&lt;t:1735689600:F&gt;</code></td></tr>
+<tr><td><code>R</code></td><td>Relative, like in 2 hours</td><td><code>&lt;t:1767225600:R&gt;</code></td></tr>
+</tbody></table>
+<p>The example number <code>1735689600</code> is 1 January 2025 at 00:00 UTC. Paste any row into Discord and you will see that moment written in your own timezone, in the style you picked.</p>
+<h2>Which style should you pick?</h2>
+<p>For events, <code>F</code> is the safest choice. It spells out the weekday, date, and time, so there is nothing to misread. Pair it with <code>R</code> in the same sentence and readers get both the exact moment and a friendly countdown.</p>
+<p>For casual plans today, <code>t</code> keeps things short. For deadlines a few days away, <code>R</code> does the talking and updates itself. For dates without a time, like a birthday or a release day, <code>D</code> reads cleanly.</p>
+<p>The long time style <code>T</code> includes seconds, which is more detail than most messages need. It shines for precise moments, like a launch or a speedrun start, where seconds genuinely matter.</p>
+<h2>Handy combinations</h2>
+<p>You can use the same number twice with different letters. A line like "Raid starts <code>&lt;t:1767225600:F&gt;</code> (<code>&lt;t:1767225600:R&gt;</code>)" gives the full date plus the countdown. Readers in every timezone get the full picture at a glance.</p>
+<p>Another favourite is a short date with a relative note for deadlines: "Entries close <code>&lt;t:1767225600:d&gt;</code>, which is <code>&lt;t:1767225600:R&gt;</code>." Short, clear, and it stays accurate as the deadline approaches.</p>
+<h2>Small rules that save headaches</h2>
+<p>Keep the code free of spaces, use seconds rather than milliseconds, and paste it as normal text rather than inside a code block. Those three habits prevent nearly every failure. The full list lives in our guide to <a href="discord-timestamp-mistakes.html">beginner mistakes that break timestamps</a>.</p>
+<p>And a gentle safety note: only paste codes you trust into your server, and be thoughtful about sharing exact times for private events. Discord's <a href="https://discord.com/safety">safety centre</a> has sensible advice on keeping your community comfortable online.</p>
+<p>New here? The <a href="index.html">Timestamp Basics HQ homepage</a> has the beginner path in order, and <a href="your-first-discord-timestamp.html">your first timestamp walkthrough</a> gets you posting in under a minute.</p>
+<h2>Copy, paste, then swap the number</h2>
+<p>The fastest way to use this page is simple. Copy a code from the table, paste it into Discord to confirm it formats, then replace the number with your own moment from a generator. Keeping the brackets, colons, and letter untouched avoids most typos.</p>
+<p>If you post events often, keep two favourites saved in your notes: one <code>F</code> code for the full date and time, and one <code>R</code> code for the countdown. With those two ready, most announcements take less than a minute to write, and readers in every timezone can plan around them with confidence.</p>
+<p>Teachers, streamers, and raid leaders all lean on the same pair. The full date answers "when exactly", and the relative wording answers "how long have I got". Together they remove the two questions that usually flood a channel right after an announcement lands.</p>
+<div class="faq"><h2>Frequently asked questions</h2>
+<h3>Which style should I use for events?</h3><p>Use F for the full date and time, or add R next to it so readers also see a countdown.</p>
+<h3>Can I leave the style letter out?</h3><p>Yes. A code with no style letter uses the short date and time style by default.</p>
+<h3>Does the R style update on its own?</h3><p>Yes. Relative timestamps update as time passes, so in 2 hours becomes in 1 hour without any edits.</p></div>
+</article><aside class="quick-ref"><h2>Quick reference</h2><ul><li>Format: <code>&lt;t:UNIX:STYLE&gt;</code></li><li><code>t</code> short time, <code>T</code> long time</li><li><code>d</code> short date, <code>D</code> long date</li><li><code>f</code> short date and time</li><li><code>F</code> long date and time</li><li><code>R</code> relative, like in 2 hours</li><li>Example: <code>&lt;t:1735689600:F&gt;</code></li></ul></aside></div>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>Timestamp Basics HQ. A plain-English guide for Discord beginners.</span><span><a href="about.html">About</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a></span></div></footer>
+</body>
+</html>

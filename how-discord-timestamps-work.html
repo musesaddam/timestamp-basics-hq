@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Discord Timestamps Work Behind the Scenes</title>
+<meta name="description" content="How Discord timestamps work: Unix time, UTC, style letters, and what Discord does when you press send, explained for beginners.">
+<link rel="canonical" href="https://musesaddam.github.io/timestamp-basics-hq/how-discord-timestamps-work.html">
+<meta property="og:title" content="How Discord Timestamps Work Behind the Scenes">
+<meta property="og:description" content="How Discord timestamps work: Unix time, UTC, style letters, and what Discord does when you press send, explained for beginners.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://musesaddam.github.io/timestamp-basics-hq/how-discord-timestamps-work.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Discord Timestamps Work Behind the Scenes",
+  "description": "How Discord timestamps work: Unix time, UTC, style letters, and what Discord does when you press send, explained for beginners.",
+  "author": {
+    "@type": "Organization",
+    "name": "Timestamp Basics HQ"
+  },
+  "datePublished": "2026-12-14",
+  "mainEntityOfPage": "https://musesaddam.github.io/timestamp-basics-hq/how-discord-timestamps-work.html"
+}
+</script>
+</head>
+<body>
+<header class="site-nav"><div class="nav-inner"><a class="logo" href="index.html">Timestamp <span>Basics HQ</span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="what-is-a-discord-timestamp.html">What Is It?</a><a href="how-discord-timestamps-work.html">How It Works</a><a href="your-first-discord-timestamp.html">First Timestamp</a><a href="discord-timestamp-mistakes.html">Mistakes</a><a href="discord-timestamp-cheat-sheet.html">Cheat Sheet</a><a href="about.html">About</a></nav></div></header>
+<main class="wrap">
+<div class="article-layout"><article class="article"><h1>How Discord Timestamps Work Behind the Scenes</h1><p class="lede">A number, a shared reference time, and one small letter. That is all Discord needs to show everyone the right local time.</p>
+<p>Once you have pasted your first timestamp and watched it turn into a tidy date, a fair question pops up: how did Discord know what time to show? The answer has three small parts. There is a number that names one exact moment, a shared reference time called UTC, and a letter that picks how the result looks.</p>
+<p>None of this needs maths on your part. But a little background makes the whole thing feel less mysterious, and it helps you fix problems when a code does not behave. Let us walk through it slowly.</p>
+<h2>Part one: the number names a moment</h2>
+<p>The middle of the code is a Unix timestamp. That is a count of seconds since 1 January 1970 at 00:00 UTC. So <code>&lt;t:1735689600:F&gt;</code> points to 1 January 2025 at 00:00 UTC, because that date sits exactly 1,735,689,600 seconds after the starting point.</p>
+<p>The beauty of a single number is that it cannot be misunderstood. "7pm on Friday" depends on where you live and which Friday you mean. A Unix number points to one moment only. Discord reads that number, then works out what that moment looks like on your clock.</p>
+<h2>Part two: UTC is the shared reference</h2>
+<p>UTC is the world's main time standard. Every timezone is measured as an offset from it, a few hours ahead or behind. If you want a clear explainer, read about <a href="https://en.wikipedia.org/wiki/Coordinated_Universal_Time">Coordinated Universal Time on Wikipedia</a> when you have a spare minute.</p>
+<p>When Discord shows your timestamp, it takes the UTC moment hidden in the number and shifts it by the reader's offset. That is why two friends can see two different clock times and both be right. They are looking at the same moment through different local clocks.</p>
+<p>Daylight saving time is handled for you as well. Because the number names an exact moment, Discord can apply the correct offset for that date in each reader's region. You do not need to remember which country changes its clocks, or when.</p>
+<h2>Part three: the letter picks the style</h2>
+<p>The last letter in the code is the style. It changes how the moment is written, not the moment itself. A lowercase <code>t</code> shows a short time, <code>T</code> shows a long time with seconds, <code>d</code> shows a short date, and <code>D</code> shows a long date.</p>
+<p>Two styles combine date and time. Lowercase <code>f</code> is the short date and time, and it is also the default if you leave the letter out. Uppercase <code>F</code> is the long version, with the weekday spelled out. Then there is <code>R</code> for relative time, as in <code>&lt;t:1767225600:R&gt;</code>, which reads like "in 2 hours" and keeps updating.</p>
+<p>Notice that the number stays the same while the letter changes. You can take one moment and present it three ways in the same message if you like. Our <a href="discord-timestamp-cheat-sheet.html">cheat sheet of every Discord timestamp format</a> shows each style side by side with examples.</p>
+<h2>What happens when you press send?</h2>
+<p>Discord scans your message for the pattern <code>&lt;t:UNIX:STYLE&gt;</code>. If it matches, Discord swaps the code for formatted text on each reader's screen. The code itself is still stored in the message, which is why editing works so well. Change the number or the letter, save, and everyone sees the update.</p>
+<p>If the pattern does not match, Discord leaves your text alone. A missing bracket or a wrong letter means the code shows as plain text. That is handy, because you can see the mistake and fix it. Our list of <a href="discord-timestamp-mistakes.html">beginner mistakes that break Discord timestamps</a> covers the usual culprits.</p>
+<h2>Why this design is so helpful</h2>
+<p>Older ways of sharing times put the work on the reader. Someone had to convert, guess, or ask. Timestamps flip that around. The sender picks one moment, and the software handles every timezone. Fewer questions, fewer late arrivals, and much calmer event channels.</p>
+<p>If you have not made one yet, try <a href="your-first-discord-timestamp.html">making your first Discord timestamp step by step</a>. And if you want the friendly overview again, the <a href="index.html">Timestamp Basics HQ homepage</a> links every guide from one place.</p>
+</article><aside class="quick-ref"><h2>Quick reference</h2><ul><li>Format: <code>&lt;t:UNIX:STYLE&gt;</code></li><li><code>t</code> short time, <code>T</code> long time</li><li><code>d</code> short date, <code>D</code> long date</li><li><code>f</code> short date and time</li><li><code>F</code> long date and time</li><li><code>R</code> relative, like in 2 hours</li><li>Example: <code>&lt;t:1735689600:F&gt;</code></li></ul></aside></div>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>Timestamp Basics HQ. A plain-English guide for Discord beginners.</span><span><a href="about.html">About</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a></span></div></footer>
+</body>
+</html>
