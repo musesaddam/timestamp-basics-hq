@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Timestamp Basics HQ | Discord Timestamps for Beginners</title>
-<meta name="description" content="Learn Discord timestamps in plain English. Simple guides, copy and paste examples, and a cheat sheet that shows the right time to every reader.">
+<title>Discord Timestamp Generator | Timestamp Basics HQ</title>
+<meta name="description" content="Free Discord timestamp generator tool with copy-ready codes, format styles, and guides. Learn Discord timestamps in plain English. Simple guides, copy and paste examples, and a cheat sheet that shows the right time to every reader.">
 <link rel="canonical" href="https://musesaddam.github.io/timestamp-basics-hq/">
-<meta property="og:title" content="Timestamp Basics HQ | Discord Timestamps for Beginners">
-<meta property="og:description" content="Learn Discord timestamps in plain English. Simple guides, copy and paste examples, and a cheat sheet that shows the right time to every reader.">
+<meta property="og:title" content="Discord Timestamp Generator | Timestamp Basics HQ">
+<meta property="og:description" content="Free Discord timestamp generator tool with copy-ready codes, format styles, and guides. Learn Discord timestamps in plain English. Simple guides, copy and paste examples, and a cheat sheet that shows the right time to every reader.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://musesaddam.github.io/timestamp-basics-hq/">
 <link rel="stylesheet" href="style.css">
@@ -75,15 +75,92 @@
       "isPartOf": {
         "@id": "https://musesaddam.github.io/timestamp-basics-hq/#webpage"
       }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://musesaddam.github.io/timestamp-basics-hq/#tool",
+      "name": "Discord Timestamp Generator by Timestamp Basics HQ",
+      "url": "https://musesaddam.github.io/timestamp-basics-hq/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "image": "https://musesaddam.github.io/timestamp-basics-hq/tool.svg",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/timestamp-basics-hq/#website"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://musesaddam.github.io/timestamp-basics-hq/#howto",
+      "name": "How to use this Discord timestamp generator",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Pick date and time",
+          "text": "Pick the date and time of your event, deadline, or announcement in the picker."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Choose display style",
+          "text": "Choose a display style such as F for full date and time or R for a relative countdown."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Copy and paste",
+          "text": "Copy the generated code and paste it into your Discord message so every member sees their local time."
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://musesaddam.github.io/timestamp-basics-hq/#tool-image",
+      "url": "https://musesaddam.github.io/timestamp-basics-hq/tool.svg",
+      "name": "Discord timestamp generator tool by Timestamp Basics HQ",
+      "width": 1200,
+      "height": 630
     }
   ]
 }
 </script>
+<meta property="og:image" content="https://musesaddam.github.io/timestamp-basics-hq/tool.svg">
 </head>
 <body>
 <header class="site-nav"><div class="nav-inner"><a class="logo" href="https://musesaddam.github.io/timestamp-basics-hq/">Timestamp <span>Basics HQ</span></a><nav class="nav-links" aria-label="Main navigation"><a href="https://musesaddam.github.io/timestamp-basics-hq/">discord timestamp generator</a><a href="what-is-a-discord-timestamp.html">What Is It?</a><a href="how-discord-timestamps-work.html">How It Works</a><a href="your-first-discord-timestamp.html">First Timestamp</a><a href="discord-timestamp-mistakes.html">Mistakes</a><a href="discord-timestamp-cheat-sheet.html">Cheat Sheet</a><a href="about.html">About</a></nav></div></header>
 <main class="wrap">
-<section class="hero"><h1>Discord timestamps, explained like a friend would</h1><p>No jargon, no guessing, and no more "wait, what time is that for me?" in your server. Learn the one small code that shows the right time to every reader, wherever they live.</p></section>
+<section class="hero"><h1>Discord Timestamp Generator by Timestamp Basics HQ</h1><p>No jargon, no guessing, and no more "wait, what time is that for me?" in your server. Learn the one small code that shows the right time to every reader, wherever they live.</p></section>
+<section id="ts-tool" aria-label="Discord timestamp generator tool" style="border:2px solid rgb(201,29,29);border-radius:16px;padding:20px;margin:24px 0">
+<h2>Discord Timestamp Generator Tool</h2>
+<img src="tool.svg" alt="Discord timestamp generator tool by Timestamp Basics HQ" width="1200" height="630" style="max-width:100%;height:auto;border-radius:12px">
+<p>Pick the date and time for your moment, choose a display style, then copy the generated code into any Discord message, announcement, or event post. Discord reads the Unix seconds inside the code and shows each member the same moment in their own local timezone, so nobody has to convert hours by hand.</p>
+<label for="ts-when"><strong>Date and time</strong></label><br>
+<input id="ts-when" type="datetime-local" style="padding:10px;margin:8px 0;max-width:100%">
+<br><label for="ts-style"><strong>Display style</strong></label><br>
+<select id="ts-style" style="padding:10px;margin:8px 0;max-width:100%">
+<option value="F">F - Full date and time</option><option value="f">f - Short date and time</option>
+<option value="R">R - Relative (in 2 hours)</option><option value="D">D - Long date</option>
+<option value="d">d - Short date</option><option value="T">T - Long time</option><option value="t">t - Short time</option>
+</select>
+<p><strong>Your Discord timestamp code:</strong></p>
+<input id="ts-out" type="text" readonly style="padding:12px;width:100%;box-sizing:border-box;font-family:monospace">
+<p>Preview in your timezone: <strong id="ts-preview"></strong></p>
+<button id="ts-copy" type="button" style="padding:12px 20px;border:0;border-radius:10px;background:rgb(201,29,29);color:#fff;cursor:pointer">Copy timestamp code</button>
+<span id="ts-copied" aria-live="polite"></span>
+<h3>How to use this Discord timestamp generator</h3>
+<ol>
+<li>Pick the date and time of your event, deadline, or announcement in the picker above.</li>
+<li>Choose a display style. Use F for a full date and time, or R for a relative countdown such as in 2 hours.</li>
+<li>Copy the generated code and paste it into your Discord message. Every member sees the moment in their own local timezone.</li>
+</ol>
+</section>
+
 <section>
 <p>Have you ever posted an event time in Discord and watched half the server show up an hour late? It happens all the time. You write "starts at 7pm" and everyone reads it in their own timezone, so 7pm means something different to almost every person. A Discord timestamp fixes that in a neat way. You paste one short code, and Discord turns it into a real date and time for each reader.</p>
 <p>That is the whole idea behind this site. Timestamp Basics HQ is a small, friendly guide for total beginners. We will show you what the code looks like, why it works, and how to use it without breaking anything. You do not need to be technical. If you can copy and paste, you can do this.</p>
@@ -110,6 +187,7 @@
 <p>The guides above run in a sensible order. The first explains what a timestamp is, the second looks behind the scenes at Unix time and UTC, and the third walks you through making your first one in under a minute. The fourth lists seven beginner mistakes with quick fixes, and the last is a cheat sheet with every style on one page, ready to bookmark for event night.</p>
 </section>
 <section>
+<section><h2>Conclusion</h2><p>A clear time is a small kindness that saves a long thread of questions. Use the generator above whenever a moment matters, pair the full date style with a relative countdown for big events, and let every member read the time in the words their own clock uses.</p></section>
 <h2>Frequently asked questions</h2>
 <h3>Do I need a bot or special permissions to post a Discord timestamp?</h3>
 <p>No. A timestamp is plain message text, so anyone who can send a message in a channel can use one. Discord formats the code automatically once you press send.</p>
@@ -122,5 +200,12 @@
 </section>
 </main>
 <footer class="site-footer"><div class="footer-inner"><span>Timestamp Basics HQ. A plain-English guide for Discord beginners.</span><span><a href="about.html">About</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a></span></div></footer>
+<script>
+(function(){var w=document.getElementById("ts-when"),s=document.getElementById("ts-style"),o=document.getElementById("ts-out"),p=document.getElementById("ts-preview"),c=document.getElementById("ts-copy"),m=document.getElementById("ts-copied");
+function pad(n){return String(n).padStart(2,"0")}var now=new Date();w.value=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate())+"T"+pad(now.getHours())+":"+pad(now.getMinutes());
+function upd(){var d=new Date(w.value);if(isNaN(d))return;var u=Math.floor(d.getTime()/1000);o.value="<t:"+u+":"+s.value+">";p.textContent=d.toLocaleString(undefined,{dateStyle:"full",timeStyle:"short"});}
+w.addEventListener("input",upd);s.addEventListener("change",upd);upd();
+c.addEventListener("click",function(){o.select();if(navigator.clipboard){navigator.clipboard.writeText(o.value).then(function(){m.textContent=" Copied.";});}else{document.execCommand("copy");m.textContent=" Copied.";}});})();
+</script>
 </body>
 </html>
